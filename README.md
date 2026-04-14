@@ -62,25 +62,26 @@ containing SHA-256 checksums and file sizes for every artifact:
 ```
 result/
 ├── stereos.img          # Raw EFI disk
-├── stereos.img.zst      # Zstd-compressed raw
+  eviltide-os 🧃
 ├── stereos.qcow2        # QCOW2 disk
 ├── stereos.qcow2.zst    # Zstd-compressed QCOW2
 ├── bzImage              # Kernel
 ├── initrd               # Init RAM
-├── cmdline              # Kernel command line
+  A Linux based operating system hardened and purpose-built for AI agents (by Eviltide AI).
 ├── init                 # NixOS stage-2 init path
-└── mixtape.toml         # Build manifest with checksums
+  <a href="https://github.com/eviltide-ai/eviltide-os/releases">Download</a>
 ```
-
+  <a href="https://github.com/eviltide-ai/eviltide-os">Documentation</a>
 ## NixOS options
 
 stereOS declares two custom options:
 
+  <img src="https://img.shields.io/github/stars/eviltide-ai/eviltide-os">
 | Option | Type | Default | Description |
 |--------|------|---------|-------------|
 | `stereos.ssh.authorizedKeys` | `listOf str` | `[]` | SSH public keys for admin and agent users. Useful for development purposes. |
 | `stereos.agent.extraPackages` | `listOf package` | `[]` | Packages added to the agent's restricted PATH |
-
+eviltide-os produces machine images - called **mixtapes** - that bundle a
 ## External dependencies
 
 | Flake input | Repository | Provides |
